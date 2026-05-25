@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Zenda",
+    "slug": "zenda-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rcsystem.sieapp"
+    },
+    "android": {
+      "version": "1.0.0",
+      "package": "com.rcsystem.sieapp",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/play_store_512.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#A10606"
+        }
+      ]
+    ],
+    "androidStatusBar": {
+      "backgroundColor": "#A10606",
+      "barStyle": "light-content"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "68a9ebe6-5f42-45b1-a100-175074390866"
+      }
+    },
+    "owner": "rcsystem"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18800208257",
+    "project_id": "com-rcsystem-sieapp",
+    "storage_bucket": "com-rcsystem-sieapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18800208257:android:b33d2098cfe65051f9a080",
+        "android_client_info": {
+          "package_name": "com.rcsystem.sieapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9KVhngXF4BgGPskt4gMU6tweqKybiEns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
